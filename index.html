@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#123c32" />
+    <meta name="description" content="RutaCerca conecta pasajeros y transportistas en comunidades remotas. Encuentra horarios, reserva tu asiento y organiza cada viaje." />
+    <title>RutaCerca — Tu camino, más cerca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="RutaCerca, inicio">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M6 28.5 15.3 9l6.1 12.2 4.1-7.5L34 31H8.2" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.7" cy="9.2" r="3" fill="currentColor"/></svg></span>
+          <span>ruta<span class="brand-light">cerca</span></span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#pasajeros">Pasajeros</a>
+          <a href="#transportistas">Transportistas</a>
+          <a href="#preguntas">Preguntas frecuentes</a>
+          <a class="button button-small button-dark" href="#contacto">Conocer la app <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-photo" role="img" aria-label="Camino entre montañas verdes"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content wrap">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> MOVILIDAD QUE CONECTA COMUNIDADES</p>
+            <h1>Tu camino,<br />más <em>cerca.</em></h1>
+            <p class="hero-lede">Encuentra un asiento, conoce tu horario y llega a donde necesitas ir. Viajar desde tu comunidad puede ser más sencillo.</p>
+            <div class="hero-actions">
+              <a class="button button-lime" href="#como-funciona">Descubre RutaCerca <span aria-hidden="true">→</span></a>
+              <a class="text-link text-link-light" href="#transportistas">¿Tienes un vehículo? <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="trip-card" aria-label="Ejemplo de viaje en RutaCerca">
+            <div class="trip-card-top"><span class="trip-label"><span class="live-dot"></span> UN VIAJE A TU MEDIDA</span><span class="trip-more" aria-hidden="true">•••</span></div>
+            <div class="route-line">
+              <div class="route-point"><span class="route-pin"></span><div><small>ORIGEN</small><strong>Tu comunidad</strong></div></div>
+              <div class="route-track"><span></span></div>
+              <div class="route-point"><span class="route-pin route-pin-end"></span><div><small>DESTINO</small><strong>Tu próximo destino</strong></div></div>
+            </div>
+            <div class="trip-card-footer"><div><small>ELIGE TU ASIENTO</small><strong>Viaja con tranquilidad</strong></div><span class="seat-icon" aria-hidden="true">▤</span></div>
+            <div class="trip-card-note"><span aria-hidden="true">✦</span> Horarios claros. Viajes mejor organizados.</div>
+          </div>
+          <div class="hero-caption"><span class="caption-rule"></span> CONECTAMOS LUGARES, ACERCAMOS PERSONAS</div>
+        </div>
+        <a class="scroll-cue" href="#bienvenida" aria-label="Desplazarse hacia abajo"><span></span></a>
+      </section>
+
+      <section class="intro section-pad" id="bienvenida">
+        <div class="wrap intro-grid">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> VIAJAR PUEDE SER MÁS SIMPLE</p>
+          <div class="intro-main"><h2>Más claridad para cada viaje.<br /><span>Más oportunidades para todos.</span></h2><p>En muchas comunidades, cada salida cuenta. RutaCerca reúne en un solo lugar a quienes necesitan viajar y a quienes hacen posible el recorrido.</p></div>
+          <a class="round-link" href="#como-funciona" aria-label="Ver cómo funciona"><span>↓</span></a>
+        </div>
+      </section>
+
+      <section class="how section-pad" id="como-funciona">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> ASÍ DE FÁCIL</p><h2>El viaje empieza<br /><span>antes de salir.</span></h2></div><p class="heading-note">Toda la información de tu recorrido, desde la primera búsqueda hasta el momento de abordar.</p></div>
+          <div class="steps-grid">
+            <article class="step-card"><span class="step-number">01</span><div class="step-icon"><svg viewBox="0 0 32 32" fill="none"><circle cx="14" cy="14" r="8" stroke="currentColor" stroke-width="1.8"/><path d="m20 20 6 6M14 10v8m-4-4h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Encuentra tu salida</h3><p>Consulta los horarios publicados y revisa las paradas disponibles en cada recorrido.</p></article>
+            <article class="step-card"><span class="step-number">02</span><div class="step-icon"><svg viewBox="0 0 32 32" fill="none"><rect x="6" y="8" width="20" height="17" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M11 5v6m10-6v6M6 14h20m-14 5h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Reserva tu asiento</h3><p>Elige un lugar disponible, realiza el pago previo y recibe tu ticket virtual.</p></article>
+            <article class="step-card"><span class="step-number">03</span><div class="step-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M25 13c0 7-9 14-9 14S7 20 7 13a9 9 0 1 1 18 0Z" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="13" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Llega listo para viajar</h3><p>Revisa los detalles de tu salida y coordina con el transportista si hace falta.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="passenger section-pad" id="pasajeros">
+        <div class="wrap passenger-grid">
+          <div class="passenger-image"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=85" alt="Camino de montaña rumbo a una nueva aventura" loading="lazy" /><div class="image-tag"><span>✦</span> TU PRÓXIMO VIAJE, MÁS CLARO</div><div class="image-stamp"><span>R</span><small>RUTA<br />CERCA</small></div></div>
+          <div class="passenger-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> PARA PASAJEROS</p><h2>Un asiento<br />que ya te <em>espera.</em></h2><p>Organiza tu salida desde antes. Revisa las opciones, reserva el asiento que prefieras y guarda tu ticket en el teléfono.</p>
+            <ul class="feature-list"><li><span class="check">✓</span><div><strong>Horarios a la vista</strong><span>Consulta las salidas disponibles para tu recorrido.</span></div></li><li><span class="check">✓</span><div><strong>Tu asiento, tu elección</strong><span>Selecciona entre los asientos disponibles en el vehículo.</span></div></li><li><span class="check">✓</span><div><strong>Ticket virtual</strong><span>Ten a mano los datos de tu reserva y tu viaje.</span></div></li></ul>
+            <a class="button button-dark" href="#contacto">Quiero conocer la app <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="operator section-pad" id="transportistas">
+        <div class="wrap operator-grid">
+          <div class="operator-copy"><p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> PARA TRANSPORTISTAS</p><h2>Tu recorrido.<br />Tu manera de <em>conectar.</em></h2><p>Publica tus salidas, organiza los asientos y mantén la información de cada viaje en un mismo lugar.</p>
+            <ul class="operator-list"><li><span class="operator-check">✓</span> Define horarios y paradas de tu recorrido</li><li><span class="operator-check">✓</span> Lleva la lista de pasajeros de cada salida</li><li><span class="operator-check">✓</span> Mantén las reservas dentro de la capacidad</li><li><span class="operator-check">✓</span> Coordina por WhatsApp cuando sea necesario</li></ul>
+            <a class="button button-lime" href="#contacto">Quiero ofrecer transporte <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="operator-visual"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1100&q=85" alt="Autobús preparado para iniciar un recorrido" loading="lazy" /><div class="capacity-card"><div class="capacity-head"><span>VIAJE ORGANIZADO</span><span class="capacity-status">● EN RUTA</span></div><div class="capacity-number">Asientos <strong>bajo control.</strong></div><div class="capacity-seats"><span class="seat active">01</span><span class="seat active">02</span><span class="seat active">03</span><span class="seat">04</span><span class="seat active">05</span><span class="seat">06</span><span class="seat">07</span><span class="seat">08</span></div><div class="capacity-foot"><span>Reservas dentro de la capacidad</span><span class="capacity-check">✓</span></div></div></div>
+        </div>
+      </section>
+
+      <section class="membership section-pad">
+        <div class="wrap membership-card"><div class="membership-icon"><svg viewBox="0 0 40 40" fill="none"><path d="m20 5 3.8 9.2L34 18l-8 6.1 2.5 10L20 28.6 11.5 34 14 24.1 6 18l10.2-3.8L20 5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div><div><p class="eyebrow">UNA COMUNIDAD QUE SE MUEVE</p><h2>Un servicio hecho para avanzar juntos.</h2><p>RutaCerca funcionará con una suscripción mensual activa para pasajeros y transportistas. Los detalles y beneficios estarán disponibles antes de suscribirte.</p></div><a class="text-link" href="#preguntas">Conoce más <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="faq section-pad" id="preguntas">
+        <div class="wrap faq-grid"><div class="faq-intro"><p class="eyebrow"><span class="eyebrow-dot"></span> ¿TIENES DUDAS?</p><h2>Preguntas<br /><span>frecuentes.</span></h2><p>Lo esencial para empezar a conocer RutaCerca.</p><a class="text-link" href="#contacto">Hablemos <span aria-hidden="true">→</span></a></div>
+          <div class="faq-list">
+            <details><summary>¿Quiénes pueden usar RutaCerca?<span class="faq-plus"></span></summary><p>La plataforma está pensada para pasajeros que necesitan viajar y para transportistas que ofrecen recorridos en su comunidad. Ambos necesitarán una suscripción mensual activa para usar la app.</p></details>
+            <details><summary>¿Cómo reservo y recibo mi ticket?<span class="faq-plus"></span></summary><p>Desde la app podrás consultar una salida, elegir un asiento disponible y realizar el pago previo. Después recibirás un ticket virtual con los detalles de tu reserva.</p></details>
+            <details><summary>¿Puedo escoger mi asiento?<span class="faq-plus"></span></summary><p>Sí. Podrás elegir un asiento que esté libre. La disponibilidad estará limitada a la capacidad del vehículo para evitar reservas de más.</p></details>
+            <details><summary>¿Quién decide las paradas del viaje?<span class="faq-plus"></span></summary><p>El transportista define las paradas autorizadas para el recorrido y las informa al publicar la salida.</p></details>
+            <details><summary>¿Cómo se usa la ubicación y WhatsApp?<span class="faq-plus"></span></summary><p>La ubicación puede ayudar al transportista a coordinar el abordaje, siempre con autorización del pasajero. Si alguien no está cerca, el transportista podrá contactarlo por WhatsApp.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contacto"><div class="cta-bg"></div><div class="wrap cta-content"><p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> CADA RUTA ABRE POSIBILIDADES</p><h2>¿Listo para acercar<br /><em>tu próximo destino?</em></h2><p>Estamos construyendo una forma más clara de organizar los viajes de tu comunidad.</p><a class="button button-lime" href="#como-funciona">Ver cómo funciona <span aria-hidden="true">↗</span></a><small class="contact-note">Pronto compartiremos los canales de contacto de RutaCerca.</small></div></section>
+    </main>
+
+    <footer class="footer"><div class="wrap footer-main"><a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M6 28.5 15.3 9l6.1 12.2 4.1-7.5L34 31H8.2" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29.7" cy="9.2" r="3" fill="currentColor"/></svg></span><span>ruta<span class="brand-light">cerca</span></span></a><p>Conectamos lugares.<br />Acercamos personas.</p><div class="footer-links"><a href="#como-funciona">Cómo funciona</a><a href="#pasajeros">Pasajeros</a><a href="#transportistas">Transportistas</a><a href="#preguntas">Preguntas frecuentes</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> RutaCerca. Todos los derechos reservados.</span><span>Hecho para comunidades en movimiento <span class="footer-heart">♥</span></span></div></footer>
+  </body>
+</html>
